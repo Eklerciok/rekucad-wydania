@@ -9,7 +9,7 @@
 <meta property="og:description" content="Ze zdjęcia rzutu do instalacji i oferty. Program na Windows dla firm od rekuperacji.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eklerciok.github.io/rekucad-wydania/">
-<meta property="og:image" content="https://eklerciok.github.io/rekucad-wydania/img/baner.jpg">
+<meta property="og:image" content="https://eklerciok.github.io/rekucad-wydania/img/baner.png">
 <link rel="icon" href="img/ikona.png">
 <style>
 @font-face{font-family:Barlow SC;font-weight:600;font-display:swap;src:url(font/barlow-semi-condensed-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F}
@@ -35,9 +35,13 @@ a{color:var(--nawiew);text-underline-offset:.2em}
 .btn:hover{background:var(--ciemny)}
 .male{font-size:.94rem;color:var(--szary)}
 
-.gora{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.1rem}
+.gora{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.5rem}
 .znak{display:flex;align-items:center;gap:.65rem;font-weight:600;color:inherit;text-decoration:none}
-.znak img{width:34px;height:34px}
+.znak span{font:600 1.5rem/.96 "Barlow SC","Arial Narrow",sans-serif;letter-spacing:-.01em}
+.glowa{background:#182632;color:#fff}
+.glowa .male{color:#c9d6e1}
+.glowa .btn{background:#6cadf8;color:#10202e}
+.glowa .btn:hover{background:#9cc8fb}
 .gora nav{display:flex;gap:1.5rem}
 .gora nav a{color:inherit;text-decoration:none;padding-block:.5rem}
 .gora nav a:hover{text-decoration:underline}
@@ -112,11 +116,10 @@ footer .w{display:flex;flex-wrap:wrap;gap:.6rem 2.5rem;justify-content:space-bet
 </style>
 </head>
 <body>
-<header class="w gora">
-  <a class="znak" href="#"><img src="img/ikona.png" alt="" width="34" height="34">Projekt rekuperacji</a>
+<div class="glowa"><header class="w gora">
+  <a class="znak" href="#"><svg viewBox="38 38 180 180" width="54" height="54" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 46L210 128L128 210L46 128Z" stroke="#eef2f5" stroke-width="13"/><path d="M92 92L164 164" stroke="#6cadf8" stroke-width="19"/><path d="M92 164L164 92" stroke="#eaa941" stroke-width="19"/></svg><span>Projekt<br>rekuperacji</span></a>
   <nav aria-label="Menu"><a href="#mozliwosci">Możliwości</a><a href="#pobierz">Pobierz</a></nav>
 </header>
-<main>
 <div class="w start">
   <h1>Ze zdjęcia rzutu robi projekt rekuperacji</h1>
   <div>
@@ -124,8 +127,8 @@ footer .w{display:flex;flex-wrap:wrap;gap:.6rem 2.5rem;justify-content:space-bet
     <a class="btn" data-pobierz href="https://github.com/Eklerciok/rekucad-wydania/releases/latest">Pobierz na Windows</a>
     <p class="male" data-wersja>Wersja 1.3.1, 139 MB</p>
   </div>
-</div>
-
+</div></div>
+<main>
 <div class="stol"><div class="w uklad">
   <figure class="foto"><img src="img/zdjecie.webp" width="1100" height="825" alt="Ciemne, krzywe zdjęcie wydrukowanego rzutu domu"><figcaption>Wgrywasz: krzywe zdjęcie w&nbsp;słabym świetle</figcaption></figure>
   <svg class="rura" viewBox="0 0 150 600" preserveAspectRatio="none" aria-hidden="true"><g fill="none" vector-effect="non-scaling-stroke"><path d="M0 270H50Q75 270 75 305V345Q75 380 100 380H150" stroke="#0b62c4" stroke-width="26" vector-effect="non-scaling-stroke"/><path d="M0 270H50Q75 270 75 305V345Q75 380 100 380H150" stroke="#b9d4f3" stroke-width="21" vector-effect="non-scaling-stroke"/><path d="M0 270H50Q75 270 75 305V345Q75 380 100 380H150" stroke="#0b62c4" stroke-width="1.5" stroke-dasharray="14 5 3 5" vector-effect="non-scaling-stroke"/></g></svg>

@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/img/baner.jpg" alt="Zdjęcie rzutu domu zamienione w plan z instalacją rekuperacji" width="900"></p>
+<p align="center"><img src="docs/img/baner.png" alt="Projekt rekuperacji: program do projektowania i wyceny wentylacji z odzyskiem ciepła"></p>
 
 # Projekt rekuperacji
 
@@ -8,7 +8,9 @@ Program na Windows dla firm, które projektują i montują rekuperację. Wgrywas
 
 Na stronie wydania wybierz plik `Projekt-rekuperacji-Setup-….exe`. Potrzebny jest Windows 10 lub 11, 64-bitowy.
 
-![Okno programu z rzutem parteru i instalacją](docs/img/program.png)
+![Ciemne zdjęcie rzutu zamienione w plan z instalacją](docs/img/przyklad.jpg)
+
+*Z lewej zdjęcie wgrane do programu, z prawej ten sam dom z ułożoną instalacją.*
 
 ## Co robi program
 
